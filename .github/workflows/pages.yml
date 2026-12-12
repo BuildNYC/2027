@@ -4,6 +4,8 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  
+# GitHub Pages deployment workflow for Build NYC 2027 event site
 
 permissions:
   contents: read
